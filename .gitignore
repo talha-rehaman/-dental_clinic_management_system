@@ -24,7 +24,7 @@ yarn-error.log
 .env.server
 .env.local
 Backup/
-
+public/assets/js/pages/leaflet-map.init.js
 # Word and Text files
 *.docx
 *.txt
